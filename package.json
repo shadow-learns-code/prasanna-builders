@@ -1,0 +1,8 @@
+{
+  "name": "prasanna-builders",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node dev-server.mjs"
+  }
+}

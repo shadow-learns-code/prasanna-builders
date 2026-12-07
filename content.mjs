@@ -1,0 +1,205 @@
+// All copy, both languages. [[double brackets]] mark a placeholder Prasanna must replace.
+export const cfg = {
+  biz: { en: '[[Business name]]', ta: '[[நிறுவனப் பெயர்]]' },
+  waNumber: '91XXXXXXXXXX', // [[replace with the WhatsApp number, country code first, digits only]]
+  phone: '+91 [[98XXX XXXXX]]',
+  email: '[[name@example.com]]',
+};
+
+export const C = {
+  htmlTitle: {
+    en: 'Er. Prasanna, civil engineer: individual homes built on contract in Nagapattinam',
+    ta: 'இன்ஜினியர் பிரசன்னா: நாகப்பட்டினத்தில் தனி வீடு கட்டித் தருகிறார்',
+  },
+  desc: {
+    en: 'Civil engineer Prasanna builds individual homes on contract in Nagapattinam and nearby towns. Written estimate first, payment stage by stage, and you can visit finished homes.',
+    ta: 'நாகப்பட்டினம் மற்றும் அருகிலுள்ள ஊர்களில் தனி வீடுகளை காண்ட்ராக்ட் முறையில் கட்டித் தரும் சிவில் இன்ஜினியர் பிரசன்னா. எழுத்துப்பூர்வ மதிப்பீடு, கட்டத்துக்குக் கட்டம் பணம்.',
+  },
+  nav: {
+    how: { en: 'How we build', ta: 'எப்படிக் கட்டுகிறோம்' },
+    pay: { en: 'Payments', ta: 'பணம்' },
+    about: { en: 'About Prasanna', ta: 'பிரசன்னா பற்றி' },
+    faq: { en: 'Questions', ta: 'கேள்விகள்' },
+    wa: { en: 'WhatsApp', ta: 'வாட்ஸ்அப்' },
+    lang: { en: 'தமிழ்', ta: 'English' },
+  },
+  hero: {
+    h1: {
+      en: 'The engineer who signs your drawing is the one standing on your site.',
+      ta: 'உங்கள் வரைபடத்தில் கையெழுத்திடும் இன்ஜினியரே தளத்திலும் நிற்பார்.',
+    },
+    lead: {
+      en: 'I am Prasanna, a civil engineer in Nagapattinam. I build individual homes on contract. You get a written estimate before the first brick is laid.',
+      ta: 'நான் பிரசன்னா, நாகப்பட்டினத்தில் இருக்கும் சிவில் இன்ஜினியர். தனி வீடுகளை காண்ட்ராக்ட் முறையில் கட்டித் தருகிறேன். முதல் செங்கல் வைப்பதற்கு முன்பே எழுத்துப்பூர்வ மதிப்பீடு தருவேன்.',
+    },
+    cta: { en: 'Message me on WhatsApp', ta: 'வாட்ஸ்அப்பில் பேசுங்கள்' },
+    cta2: { en: 'See how payments work', ta: 'பணம் எப்படி என்று பாருங்கள்' },
+    floatRow: { en: 'Next start', ta: 'அடுத்த வேலை தொடக்கம்' },
+    floatTitle: { en: 'Taking two new homes from [[month]]', ta: '[[மாதம்]] முதல் இரண்டு புதிய வீடுகள்' },
+    alt: {
+      en: 'Sample drawing sheet showing the front elevation and ground floor plan of a small home',
+      ta: 'ஒரு சிறிய வீட்டின் முகப்புத் தோற்றமும் தரைத்தளப் படமும் உள்ள மாதிரி வரைபடம்',
+    },
+  },
+  fears: {
+    h: { en: 'What people ask before they hire a builder', ta: 'ஒரு கட்டுநரை அமர்த்தும் முன் எல்லோரும் கேட்பது' },
+    p: {
+      en: 'These are the worries I hear on the first visit. Each one has a plain answer, and the answer goes into the contract. The last three lines are finished homes you can visit.',
+      ta: 'முதல் சந்திப்பிலேயே நான் கேட்கும் கவலைகள் இவை. ஒவ்வொன்றுக்கும் நேரான பதில் உண்டு. அந்தப் பதில் ஒப்பந்தத்திலும் இருக்கும். கடைசி மூன்று வரிகள் நீங்கள் போய்ப் பார்க்கக்கூடிய முடிந்த வீடுகள்.',
+    },
+    rows: [
+      { n: { en: 'Will the house be left half built?', ta: 'வீடு பாதியில் நின்றுவிடுமா?' },
+        s: { en: 'You pay by stage, after you have seen the work. Money never runs ahead of the building.', ta: 'வேலையைப் பார்த்த பிறகே கட்டத்துக்குக் கட்டம் பணம் கொடுப்பீர்கள். கட்டிடத்தை விட பணம் முன்னால் போகாது.' },
+        v: { en: 'Pay by stage', ta: 'கட்டம் வாரியாக' } },
+      { n: { en: 'Will the rate change halfway?', ta: 'நடுவில் ரேட் மாறுமா?' },
+        s: { en: 'The written estimate fixes the rate for what we agree. A change you ask for is priced before it is built.', ta: 'எழுத்துப்பூர்வ மதிப்பீடு ஒப்புக்கொண்ட வேலைக்கு ரேட்டை நிலைநிறுத்தும். நீங்கள் கேட்கும் மாற்றத்துக்கு, செய்யும் முன்பே விலை சொல்வேன்.' },
+        v: { en: 'Fixed in writing', ta: 'எழுத்தில் உறுதி' } },
+      { n: { en: 'Will the cement and steel be what we agreed?', ta: 'சிமெண்ட், கம்பி சொன்ன தரத்தில் இருக்குமா?' },
+        s: { en: 'Brands go into the contract. Bills are open to you, and you can come to the site any day.', ta: 'பிராண்டுகள் ஒப்பந்தத்தில் எழுதப்படும். பில்களை நீங்கள் பார்க்கலாம். எந்த நாளும் தளத்துக்கு வரலாம்.' },
+        v: { en: 'Brands in contract', ta: 'ஒப்பந்தத்தில் பிராண்டு' } },
+      { n: { en: 'Who will actually be on site?', ta: 'தளத்தில் உண்மையில் யார் இருப்பார்?' },
+        s: { en: 'I go to every site myself. Photos of each pour reach you on WhatsApp the same day, with a short update every week.', ta: 'ஒவ்வொரு தளத்துக்கும் நானே போவேன். ஒவ்வொரு கான்கிரீட் வேலையின் படங்களும் அன்றே வாட்ஸ்அப்பில் வரும். வாரம் ஒருமுறை சிறு தகவலும் வரும்.' },
+        v: { en: 'The engineer', ta: 'இன்ஜினியர் நேரில்' } },
+      { n: { en: 'Can I see homes you have finished?', ta: 'முடித்த வீடுகளைப் பார்க்கலாமா?' },
+        s: { en: 'Yes. Visit one of the homes below and ask the owner anything you like.', ta: 'தாராளமாக. கீழே உள்ள ஒரு வீட்டுக்குப் போய் உரிமையாளரிடம் எது வேண்டுமானாலும் கேளுங்கள்.' },
+        v: { en: 'House visits', ta: 'வீடு பார்க்கலாம்' } },
+    ],
+  },
+  how: {
+    h: { en: 'How your house goes up, stage by stage', ta: 'உங்கள் வீடு கட்டம் கட்டமாக எப்படி எழுகிறது' },
+    steps: [
+      { h: { en: 'Foundation: the soil decides the depth', ta: 'அஸ்திவாரம்: மண்தான் ஆழத்தைத் தீர்மானிக்கும்' },
+        p: { en: 'We test the soil first. Depth and footing size come from the result, and you see it before we pour.', ta: 'முதலில் மண் பரிசோதனை செய்வோம். அதன் முடிவிலிருந்தே ஆழமும் அளவும் முடிவாகும். கான்கிரீட் போடும் முன் அந்த முடிவை நீங்கள் பார்க்கலாம்.' },
+        alt: { en: 'Drawing of the foundation and plinth below ground level', ta: 'தரைமட்டத்துக்குக் கீழே அஸ்திவாரமும் பிளிந்தும்' } },
+      { h: { en: 'Columns, beams and walls', ta: 'தூண், பீம், சுவர்' },
+        p: { en: 'Everything is built to the drawing, with the steel and cement named in your contract. Photos of each pour reach you the same day.', ta: 'எல்லாமே வரைபடத்தின்படி, ஒப்பந்தத்தில் சொன்ன கம்பி, சிமெண்டில் கட்டப்படும். ஒவ்வொரு கான்கிரீட் வேலையின் படங்களும் அன்றே உங்களுக்கு வந்துவிடும்.' },
+        alt: { en: 'Drawing of the walls, columns and openings', ta: 'சுவர், தூண், கதவு ஜன்னல் இடங்கள்' } },
+      { h: { en: 'The roof slab', ta: 'மாடிக் கூரை (ஸ்லாப்)' },
+        p: { en: 'I check the steel before the concrete goes in. The slab is poured in one day and kept wet for two weeks.', ta: 'கான்கிரீட் போடும் முன் கம்பி வேலையை நானே சரிபார்ப்பேன். ஸ்லாப் ஒரே நாளில் போடப்பட்டு, இரண்டு வாரம் தண்ணீர் விட்டுப் பராமரிக்கப்படும்.' },
+        alt: { en: 'Drawing of the roof slab, parapet and water tank', ta: 'கூரை ஸ்லாப், பாராபெட், தண்ணீர்த் தொட்டி' } },
+      { h: { en: 'Finishing and handover', ta: 'பூச்சு வேலை, ஒப்படைப்பு' },
+        p: { en: 'Plaster, floor, wiring, plumbing and paint. We walk through each room with a checklist before the last payment.', ta: 'பூச்சு, தரை, மின் வேலை, குழாய், வண்ணம். கடைசித் தவணைக்கு முன் ஒவ்வொரு அறையையும் பட்டியலோடு சேர்ந்து பார்ப்போம்.' },
+        alt: { en: 'Drawing of the finished home with steps and compound wall', ta: 'படிகள், காம்பவுண்டு சுவருடன் முடிந்த வீடு' } },
+    ],
+  },
+  delta: {
+    h: { en: 'Built for the delta, not copied from a city plan', ta: 'நகரத் திட்டத்தைப் பார்த்துக் காப்பியடிக்காமல், டெல்டாவுக்கே கட்டியது' },
+    p1: {
+      en: 'Nagapattinam is close to the sea. The water table is high, the air carries salt, and the northeast monsoon brings weeks of rain.',
+      ta: 'நாகப்பட்டினம் கடலுக்கு அருகில் இருக்கிறது. நிலத்தடி நீர் மேலேயே நிற்கும், காற்றில் உப்பு இருக்கும், வடகிழக்குப் பருவமழை வாரக்கணக்கில் பெய்யும்.',
+    },
+    p2: {
+      en: 'So I design for it: footings tied with a plinth beam, extra concrete cover over the steel so it does not rust, damp-proofing at the plinth, and a roof slope that really drains. Big pours are planned around the rains.',
+      ta: 'அதனால் அதற்கேற்ப வடிவமைக்கிறேன். பிளிந்த் பீமால் இணைக்கப்பட்ட அஸ்திவாரம், கம்பி துருப்பிடிக்காமல் இருக்கக் கூடுதல் கான்கிரீட் மூடல், பிளிந்தில் ஈரத்தடுப்பு, தண்ணீர் உண்மையிலேயே வடியும் கூரைச் சாய்வு. பெரிய கான்கிரீட் வேலைகளை மழைக்காலம் பார்த்துத் திட்டமிடுவேன்.',
+    },
+    alt: { en: 'Section drawing of a foundation above the water table', ta: 'நிலத்தடி நீர்மட்டத்துக்கு மேலே அஸ்திவாரத்தின் வெட்டுத் தோற்றம்' },
+  },
+  contract: {
+    h: { en: 'Two ways to work together', ta: 'இணைந்து வேலை செய்ய இரண்டு வழிகள்' },
+    p: { en: 'Pick whichever fits your time. The rate per square foot is written into the estimate either way.', ta: 'உங்கள் நேரத்துக்கு ஏற்றதைத் தேர்ந்தெடுங்கள். எப்படியாயினும் சதுர அடிக்கான ரேட் மதிப்பீட்டில் எழுதப்படும்.' },
+    rows: [
+      { n: { en: 'Full contract', ta: 'முழு காண்ட்ராக்ட்' },
+        s: { en: 'I buy the materials, run the labour and answer for the result. Best if you live abroad or far away.', ta: 'பொருட்கள் வாங்குவது, ஆட்கள் நிர்வகிப்பது எல்லாம் என் பொறுப்பு. வெளிநாட்டிலோ தொலைவிலோ இருப்பவர்களுக்கு ஏற்றது.' },
+        v: { en: '[[₹1,800 to ₹2,100]] per sq ft', ta: 'சதுர அடிக்கு [[₹1,800 முதல் ₹2,100 வரை]]' } },
+      { n: { en: 'Labour contract', ta: 'லேபர் காண்ட்ராக்ட்' },
+        s: { en: 'You buy the materials and I run the work. The rate is lower, but you need time to watch stock and bills.', ta: 'பொருட்களை நீங்கள் வாங்குவீர்கள், வேலையை நான் நடத்துவேன். ரேட் குறைவு, ஆனால் இருப்பையும் பில்லையும் பார்க்க நேரம் வேண்டும்.' },
+        v: { en: '[[₹1,100 to ₹1,300]] per sq ft', ta: 'சதுர அடிக்கு [[₹1,100 முதல் ₹1,300 வரை]]' } },
+    ],
+  },
+  pay: {
+    h: { en: 'Where your money goes, and when', ta: 'உங்கள் பணம் எங்கே, எப்போது போகிறது' },
+    p: { en: 'Each payment follows finished work. The percentages below are the usual split. We fix the final numbers together and write them down.', ta: 'ஒவ்வொரு தவணையும் முடிந்த வேலையைத் தொடர்ந்தே வரும். கீழே உள்ளது வழக்கமான பிரிவு. இறுதி எண்களை சேர்ந்து முடிவுசெய்து எழுதிக்கொள்வோம்.' },
+    rows: [
+      { n: { en: 'Booking and drawings', ta: 'முன்பதிவு, வரைபடம்' }, v: '[[ ]]%' },
+      { n: { en: 'Foundation and plinth done', ta: 'அஸ்திவாரம், பிளிந்த் முடிந்ததும்' }, v: '[[ ]]%' },
+      { n: { en: 'Walls up to the roof level', ta: 'கூரை மட்டம் வரை சுவர்' }, v: '[[ ]]%' },
+      { n: { en: 'Roof slab done', ta: 'ஸ்லாப் முடிந்ததும்' }, v: '[[ ]]%' },
+      { n: { en: 'Plaster, floor and fittings', ta: 'பூச்சு, தரை, பொருத்துதல்' }, v: '[[ ]]%' },
+      { n: { en: 'Handover after the room-by-room check', ta: 'அறை அறையாகப் பார்த்த பின் ஒப்படைப்பு' }, v: '[[ ]]%' },
+    ],
+  },
+  about: {
+    h: { en: 'Er. Prasanna', ta: 'இன்ஜினியர் பிரசன்னா' },
+    p1: { en: 'B.E. Civil Engineering, [[college]], [[year]]. [[Number]] years on building sites in and around Nagapattinam.', ta: 'B.E. சிவில் இன்ஜினியரிங், [[கல்லூரி]], [[ஆண்டு]]. நாகப்பட்டினம் மற்றும் சுற்றுவட்டாரத்தில் [[எண்]] ஆண்டுகள் கட்டுமான அனுபவம்.' },
+    p2: { en: '[[In two or three lines, say in your own words why you build homes and what you will not compromise on.]]', ta: '[[நீங்கள் ஏன் வீடு கட்டுகிறீர்கள், எதில் சமரசம் செய்ய மாட்டீர்கள் என்பதை உங்கள் சொற்களில் இரண்டு மூன்று வரிகளில் எழுதுங்கள்.]]' },
+    p4: { en: 'Registration: [[licence or council number]]. Approvals handled with [[local body or DTCP]].', ta: 'பதிவு: [[உரிமம் அல்லது கவுன்சில் எண்]]. அனுமதி: [[உள்ளாட்சி அல்லது DTCP]] வழியாக.' },
+    p3: { en: 'I take only as many homes as I can visit every week. I work in [[towns]].', ta: 'வாரந்தோறும் நேரில் போய்ப் பார்க்க முடிந்த எண்ணிக்கையிலேயே வீடுகளை எடுக்கிறேன். [[ஊர்கள்]] பகுதிகளில் வேலை செய்கிறேன்.' },
+    alt: { en: 'Placeholder for a portrait of Er. Prasanna', ta: 'இன்ஜினியர் பிரசன்னாவின் படத்துக்கான இடம்' },
+  },
+  homes: {
+    h: { en: 'Homes you can go and see', ta: 'நீங்களே போய்ப் பார்க்கக்கூடிய வீடுகள்' },
+    p: { en: 'Each owner has agreed to take a call from you.', ta: 'ஒவ்வொரு உரிமையாளரும் உங்கள் அழைப்பை ஏற்றுப் பேச ஒப்புக்கொண்டுள்ளனர்.' },
+    rows: [
+      { n: { en: '[[Owner name]], [[town]]', ta: '[[உரிமையாளர் பெயர்]], [[ஊர்]]' }, s: { en: '[[1,200 sq ft, ground floor, finished 2025]]. “[[One line from the owner]]” [[link to the Google review]]', ta: '[[1,200 சதுர அடி, தரைத்தளம், 2025-ல் முடிந்தது]]. “[[உரிமையாளரின் ஒரு வரி]]” [[கூகுள் மதிப்புரை இணைப்பு]]' }, v: { en: 'Ask for address', ta: 'முகவரி கேளுங்கள்' } },
+      { n: { en: '[[Owner name]], [[town]]', ta: '[[உரிமையாளர் பெயர்]], [[ஊர்]]' }, s: { en: '[[Size, year, built or ongoing]]. “[[One line from the owner]]” [[review link]]', ta: '[[அளவு, ஆண்டு, முடிந்ததா நடப்பதா]]. “[[உரிமையாளரின் ஒரு வரி]]” [[மதிப்புரை இணைப்பு]]' }, v: { en: 'Ask for address', ta: 'முகவரி கேளுங்கள்' } },
+      { n: { en: '[[Owner name]], [[town]]', ta: '[[உரிமையாளர் பெயர்]], [[ஊர்]]' }, s: { en: '[[Size, year, built or ongoing]]. “[[One line from the owner]]” [[review link]]', ta: '[[அளவு, ஆண்டு, முடிந்ததா நடப்பதா]]. “[[உரிமையாளரின் ஒரு வரி]]” [[மதிப்புரை இணைப்பு]]' }, v: { en: 'Ask for address', ta: 'முகவரி கேளுங்கள்' } },
+    ],
+  },
+  faq: {
+    h: { en: 'Questions people ask me', ta: 'என்னிடம் கேட்கப்படும் கேள்விகள்' },
+    items: [
+      { q: { en: 'How much will my house cost?', ta: 'என் வீட்டுக்கு எவ்வளவு ஆகும்?' },
+        a: { en: 'It depends on the size, the floors and the finish you choose. Send me your plot size and a rough plan on WhatsApp and I will give you a written estimate after a site visit.', ta: 'அளவு, தளங்கள், நீங்கள் தேர்ந்தெடுக்கும் பூச்சு ஆகியவற்றைப் பொறுத்தது. மனை அளவையும் தோராய வரைபடத்தையும் வாட்ஸ்அப்பில் அனுப்புங்கள். தளத்தைப் பார்த்த பின் எழுத்துப்பூர்வ மதிப்பீடு தருவேன்.' } },
+      { q: { en: 'I live abroad. Can you build for me?', ta: 'நான் வெளிநாட்டில் இருக்கிறேன். எனக்குக் கட்டித் தர முடியுமா?' },
+        a: { en: 'Yes. Many families do this. You get photos after every pour, a weekly update and a video call at each payment, and a relative can visit on your behalf.', ta: 'முடியும். பல குடும்பங்கள் இப்படித்தான் செய்கின்றன. ஒவ்வொரு கான்கிரீட் வேலைக்குப் பிறகும் படங்கள், வாராந்திர தகவல், ஒவ்வொரு தவணையின்போதும் வீடியோ அழைப்பு. உங்கள் சார்பாக உறவினர் வந்தும் பார்க்கலாம்.' } },
+      { q: { en: 'Do you help with the plan and approval?', ta: 'வரைபடம், அனுமதி வேலைகளில் உதவுவீர்களா?' },
+        a: { en: 'I prepare the drawings and guide you through the local body approval. [[Confirm: fees and what is included.]]', ta: 'வரைபடம் தயாரித்து, உள்ளாட்சி அனுமதி பெறுவதில் வழிகாட்டுவேன். [[உறுதிசெய்யவும்: கட்டணம், எதெல்லாம் உள்ளடங்கும்.]]' } },
+      { q: { en: 'How long does a house take?', ta: 'ஒரு வீடு கட்ட எவ்வளவு காலம் ஆகும்?' },
+        a: { en: 'A ground-floor home usually takes [[ ]] months. The monsoon can add weeks, and I tell you that at the start.', ta: 'தரைத்தள வீடு பொதுவாக [[ ]] மாதங்கள் ஆகும். பருவமழை சில வாரங்களைக் கூட்டலாம். அதை ஆரம்பத்திலேயே சொல்லிவிடுவேன்.' } },
+      { q: { en: 'What if something goes wrong after handover?', ta: 'ஒப்படைத்த பிறகு ஏதாவது பிரச்சினை வந்தால்?' },
+        a: { en: 'Call me. Defects in the work are fixed at my cost for [[ ]] months, and the terms are written in the contract.', ta: 'எனக்கு அழைக்கலாம். வேலையில் உள்ள குறைகள் [[ ]] மாதங்களுக்கு என் செலவில் சரிசெய்யப்படும். நிபந்தனைகள் ஒப்பந்தத்தில் இருக்கும்.' } },
+    ],
+  },
+  close: {
+    h: { en: 'Tell me about your plot', ta: 'உங்கள் மனையைப் பற்றிச் சொல்லுங்கள்' },
+    p: { en: 'Send the location and the size on WhatsApp. I reply the same day and come to see the site.', ta: 'இடத்தையும் அளவையும் வாட்ஸ்அப்பில் அனுப்புங்கள். அதே நாளில் பதில் சொல்லி, தளத்தைப் பார்க்க வருவேன்.' },
+    cta: { en: 'Message me on WhatsApp', ta: 'வாட்ஸ்அப்பில் பேசுங்கள்' },
+    lede: { en: 'Individual homes on contract, Nagapattinam.', ta: 'நாகப்பட்டினத்தில் தனி வீடுகள், காண்ட்ராக்ட் முறையில்.' },
+    callh: { en: 'Contact', ta: 'தொடர்புக்கு' },
+    seeh: { en: 'On this page', ta: 'இந்தப் பக்கத்தில்' },
+    legal: { en: 'All rights reserved.', ta: 'அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.' },
+  },
+  waText: {
+    en: 'Hello Er. Prasanna, I would like to talk about building a house.',
+    ta: 'வணக்கம் இன்ஜினியர் பிரசன்னா, வீடு கட்டுவது பற்றிப் பேச விரும்புகிறேன்.',
+  },
+  call: { en: 'Call', ta: 'அழை' },
+  skip: { en: 'Skip to content', ta: 'உள்ளடக்கத்துக்குச் செல்' },
+};
+
+Object.assign(C, {
+  est: {
+    h: { en: 'Get a rough number before you message anyone', ta: 'யாருக்கும் செய்தி அனுப்பும் முன் ஒரு தோராய எண்' },
+    p: { en: 'No phone number needed. This is a range from the rates above. The written estimate after a site visit is the one that counts.', ta: 'தொலைபேசி எண் தேவையில்லை. மேலே உள்ள ரேட்டிலிருந்து வரும் தோராய வரம்பு இது. தளத்தைப் பார்த்த பின் தரும் எழுத்துப்பூர்வ மதிப்பீடுதான் இறுதி.' },
+    area: { en: 'Built-up area in square feet', ta: 'கட்டிடப் பரப்பு (சதுர அடி)' },
+    type: { en: 'Contract type', ta: 'காண்ட்ராக்ட் வகை' },
+    full: { en: 'Full contract', ta: 'முழு காண்ட்ராக்ட்' },
+    labour: { en: 'Labour contract', ta: 'லேபர் காண்ட்ராக்ட்' },
+    out: { en: 'Rough range', ta: 'தோராய வரம்பு' },
+    unit: { en: 'lakh', ta: 'லட்சம் வரை' },
+    send: { en: 'Send this to Prasanna on WhatsApp', ta: 'இதைப் பிரசன்னாவுக்கு வாட்ஸ்அப்பில் அனுப்புங்கள்' },
+    msg: { en: 'Hello Er. Prasanna, I want to build about {a} sq ft ({t}). The rough range shows {r} lakh. Can we talk?', ta: 'வணக்கம் இன்ஜினியர் பிரசன்னா, சுமார் {a} சதுர அடி வீடு கட்ட விரும்புகிறேன் ({t}). தோராய வரம்பு {r} லட்சம். பேசலாமா?' },
+  },
+  covers: {
+    h: { en: 'What the rate covers, and what it does not', ta: 'ரேட்டில் எது உள்ளடங்கும், எது உள்ளடங்காது' },
+    p: { en: 'Written into the estimate, so nothing turns up as a surprise bill later.', ta: 'மதிப்பீட்டில் எழுதப்படும். அதனால் பிறகு எதிர்பாராத பில் வராது.' },
+    rows: [
+      { n: { en: 'Included', ta: 'உள்ளடங்குவது' }, s: { en: 'Foundation to handover: structure, brickwork, plaster, flooring, plumbing and electrical points, painting. [[Confirm the list.]]', ta: 'அஸ்திவாரம் முதல் ஒப்படைப்பு வரை: கட்டுமானம், செங்கல் வேலை, பூச்சு, தரை, குழாய், மின் இணைப்பு இடங்கள், வண்ணம். [[பட்டியலை உறுதிசெய்யவும்.]]' }, v: { en: 'In the rate', ta: 'ரேட்டில்' } },
+      { n: { en: 'Not included', ta: 'உள்ளடங்காதது' }, s: { en: '[[Compound wall, borewell, sump, modular kitchen, furniture, lift. Edit to match what you really exclude.]]', ta: '[[காம்பவுண்டு சுவர், போர்வெல், சம்ப், மாடுலர் கிச்சன், மரச்சாமான்கள், லிஃப்ட். நீங்கள் உண்மையில் விலக்குவதை எழுதுங்கள்.]]' }, v: { en: 'Priced apart', ta: 'தனி விலை' } },
+      { n: { en: 'Plan and approval', ta: 'வரைபடம், அனுமதி' }, s: { en: 'Drawings and approval help are charged. [[Fee]] and the government fee is paid by the owner.', ta: 'வரைபடம், அனுமதி உதவிக்குக் கட்டணம் உண்டு. [[கட்டணம்]]. அரசுக் கட்டணத்தை உரிமையாளர் செலுத்த வேண்டும்.' }, v: { en: 'Charged', ta: 'கட்டணம் உண்டு' } },
+      { n: { en: 'Materials in the contract', ta: 'ஒப்பந்தத்தில் பொருட்கள்' }, s: { en: 'Cement [[brand and grade]], steel [[brand and grade]], bricks [[type]]. Only what is written is used.', ta: 'சிமெண்ட் [[பிராண்டு, தரம்]], கம்பி [[பிராண்டு, தரம்]], செங்கல் [[வகை]]. எழுதியதே பயன்படுத்தப்படும்.' }, v: { en: 'Named brands', ta: 'பெயருடன்' } },
+    ],
+  },
+  form: {
+    h: { en: 'Or leave your number', ta: 'அல்லது உங்கள் எண்ணை விடுங்கள்' },
+    name: { en: 'Your name', ta: 'உங்கள் பெயர்' },
+    phone: { en: 'Phone number (required)', ta: 'தொலைபேசி எண் (அவசியம்)' },
+    town: { en: 'Town of the plot', ta: 'மனை இருக்கும் ஊர்' },
+    send: { en: 'Send on WhatsApp', ta: 'வாட்ஸ்அப்பில் அனுப்பு' },
+    err: { en: 'Please enter a 10 digit phone number.', ta: '10 இலக்க தொலைபேசி எண்ணை உள்ளிடுங்கள்.' },
+    msg: { en: 'Hello Er. Prasanna, I am {n} from {t}. Please call me on {p} about building a house.', ta: 'வணக்கம் இன்ஜினியர் பிரசன்னா, நான் {t} பகுதியில் இருந்து {n}. வீடு கட்டுவது பற்றி {p} எண்ணில் அழைக்கவும்.' },
+  },
+  monsoon: { en: 'Monsoon', ta: 'பருவமழை' },
+  replay: { en: 'Build again', ta: 'மீண்டும் கட்டு' },
+  stages3d: { en: ['Foundation', 'Columns', 'Walls', 'Roof slab', 'Finished'], ta: ['அஸ்திவாரம்', 'தூண்கள்', 'சுவர்கள்', 'கூரை ஸ்லாப்', 'முடிந்தது'] },
+});
